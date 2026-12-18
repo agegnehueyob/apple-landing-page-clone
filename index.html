@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./assets/apple/favicon.svg" />
+    <title>Apple</title>
+    <meta
+      name="description"
+      content="Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple HomeView."
+    />
+    <meta property="og:title" content="Apple" />
+    <meta
+      property="og:description"
+      content="Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple HomeView."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Global Navigation Bar (Bootstrap navbar + smooth mobile collapse) -->
+    <header class="sticky-top site-header">
+      <nav class="navbar navbar-expand-lg p-0" aria-label="Global">
+        <div class="container-fluid nav-wrap">
+          <!-- Apple Logo -->
+          <a class="nav-icon" aria-label="Apple">
+            <svg viewBox="0 0 14 44" width="16" height="56" fill="currentColor" aria-hidden="true">
+              <path d="M13.0729 17.6825a3.61 3.61 0 0 0-1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1-1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1-1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0-.031-.32 3.5686 3.5686 0 0 0-2.3445 1.2084 3.4629 3.4629 0 0 0-.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z" />
+            </svg>
+          </a>
+
+          <!-- Desktop links (direct siblings of Apple logo, Search & Bag for equal spacing) -->
+          <a class="nav-link d-none d-lg-block">Store</a>
+          <a class="nav-link d-none d-lg-block">Mac</a>
+          <a class="nav-link d-none d-lg-block">iPad</a>
+          <a class="nav-link d-none d-lg-block">iPhone</a>
+          <a class="nav-link d-none d-lg-block">Watch</a>
+          <a class="nav-link d-none d-lg-block">Vision</a>
+          <a class="nav-link d-none d-lg-block">AirPods</a>
+          <a class="nav-link d-none d-lg-block">Home</a>
+          <a class="nav-link d-none d-lg-block">Entertainment</a>
+          <a class="nav-link d-none d-lg-block">Accessories</a>
+          <a class="nav-link d-none d-lg-block">Support</a>
+
+          <!-- Search, Bag & Mobile Hamburger (grouped on mobile, flattened on desktop) -->
+          <div class="icon-group d-flex align-items-center gap-3">
+            <a class="nav-icon" aria-label="Search apple.com">
+              <svg viewBox="0 0 15 44" width="16" height="56" fill="currentColor" aria-hidden="true">
+                <path d="M14.298 27.202l-3.87-3.87c.701-.929 1.122-2.081 1.122-3.332 0-3.06-2.489-5.55-5.55-5.55s-5.55 2.49-5.55 5.55 2.49 5.55 5.55 5.55c1.251 0 2.403-.421 3.332-1.122l3.87 3.87c.151.151.35.228.548.228s.396-.076.548-.228a.775.775 0 0 0 0-1.096zM1.55 20c0-2.454 1.996-4.45 4.45-4.45s4.45 1.996 4.45 4.45-1.996 4.45-4.45 4.45S1.55 22.454 1.55 20z" />
+              </svg>
+            </a>
+            <a class="nav-icon" aria-label="Shopping Bag">
+              <svg viewBox="0 0 14 44" width="16" height="56" fill="currentColor" aria-hidden="true">
+                <path d="M11.3535 16.0283h-1.0205a3.4229 3.4229 0 0 0-3.333-2.9648 3.4229 3.4229 0 0 0-3.333 2.9648H2.6465a2.1184 2.1184 0 0 0-2.1162 2.1162v7.7158a2.1186 2.1186 0 0 0 2.1162 2.1162h8.707a2.1186 2.1186 0 0 0 2.1162-2.1162v-7.7158a2.1184 2.1184 0 0 0-2.1162-2.1162zm-4.3535-1.8652a2.3169 2.3169 0 0 1 2.2227 1.8652H4.7773a2.3169 2.3169 0 0 1 2.2227-1.8652zm5.37 11.6972a1.0176 1.0176 0 0 1-1.0166 1.0166h-8.707a1.0176 1.0176 0 0 1-1.0166-1.0166v-7.7158a1.0176 1.0176 0 0 1 1.0166-1.0166h8.707a1.0176 1.0176 0 0 1 1.0166 1.0166z" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              class="navbar-toggler d-lg-none border-0 shadow-none p-1 menu-btn"
+              data-bs-toggle="collapse"
+              data-bs-target="#mobileNav"
+              aria-controls="mobileNav"
+              aria-expanded="false"
+              aria-label="Menu"
+            >
+              <span class="menu-line top"></span>
+              <span class="menu-line bottom"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile dropdown menu (Bootstrap smooth collapse) -->
+        <div class="collapse d-lg-none mobile-drawer" id="mobileNav">
+          <div class="d-flex flex-column gap-2 px-4 py-3 pb-4 bg-white border-top shadow-sm">
+            <a class="mobile-link">Store</a>
+            <a class="mobile-link">Mac</a>
+            <a class="mobile-link">iPad</a>
+            <a class="mobile-link">iPhone</a>
+            <a class="mobile-link">Watch</a>
+            <a class="mobile-link">Vision</a>
+            <a class="mobile-link">AirPods</a>
+            <a class="mobile-link">Home</a>
+            <a class="mobile-link">Entertainment</a>
+            <a class="mobile-link">Accessories</a>
+            <a class="mobile-link">Support</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="d-flex flex-column gap-12 pb-12 bg-white">
+      <!-- Hero 1: Last-minute gifts -->
+      <section
+        class="hero surface-alt d-flex flex-column align-items-center justify-content-center text-center px-3"
+        id="holiday-hero"
+        aria-labelledby="holiday-title"
+      >
+        <div class="bg-img img-holiday mb-3" role="img" aria-label="Apple holiday gift ribbon emblem"></div>
+        <h1 id="holiday-title" class="hero-title fw-semibold mb-2">
+          <span class="text-nowrap">Last-minute gifts</span><br />they’ll love.
+        </h1>
+        <p class="hero-sub mb-3">
+          There’s still time to find<br class="d-md-none" /> something perfect this holiday.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-nowrap">
+          <a class="btn apple-btn-primary rounded-pill">Shop gifts</a>
+        </div>
+      </section>
+
+      <!-- Hero 2: iPhone -->
+      <section
+        class="hero surface-light d-flex flex-column align-items-center justify-content-between text-center pt-5 px-3"
+        id="iphone"
+        aria-labelledby="iphone-title"
+      >
+        <div>
+          <h2 id="iphone-title" class="hero-title fw-semibold mb-2">iPhone</h2>
+          <p class="hero-sub mb-3">
+            Meet the most powerful<br class="d-md-none" /> iPhone lineup ever.
+          </p>
+          <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+            <a class="btn apple-btn-primary rounded-pill">Learn more</a>
+            <a class="btn apple-btn-outline rounded-pill">Shop iPhone</a>
+          </div>
+        </div>
+        <div
+          class="bg-img img-iphone mt-4"
+          role="img"
+          aria-label="Burgundy iPhone 18 Pro behind an unfolded silver iPhone Duo display"
+        ></div>
+      </section>
+
+      <!-- Hero 3: AirPods Pro 3 -->
+      <section
+        class="hero surface-light d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-4 px-3"
+        id="airpods-pro-3"
+        aria-labelledby="airpods-title"
+      >
+        <div>
+          <h2 id="airpods-title" class="hero-title fw-semibold mb-2">AirPods Pro 3</h2>
+          <p class="hero-sub mb-3">
+            The world’s best in-ear<br class="d-md-none" /> Active Noise Cancellation.
+          </p>
+          <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+            <a class="btn apple-btn-primary rounded-pill">Learn more</a>
+            <a class="btn apple-btn-outline rounded-pill">Buy</a>
+          </div>
+        </div>
+        <div
+          class="bg-img img-airpods my-auto"
+          role="img"
+          aria-label="Pair of white AirPods Pro 3 earbuds facing each other"
+        ></div>
+      </section>
+
+      <!-- Promo Row 1: iPad | WATCH SERIES 12 -->
+      <section class="container-fluid px-12" aria-label="iPad and Apple Watch Series 12">
+        <div class="row row-cols-1 row-cols-lg-2 g-12">
+          <div class="col">
+            <article
+              class="tile surface-light d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-4 px-3"
+              id="ipad"
+            >
+              <div>
+                <h3 class="tile-title fw-semibold mb-2">iPad</h3>
+                <p class="tile-sub mb-3">
+                  Now with the speed of the A16 chip<br />and double the starting storage.
+                </p>
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+                  <a class="btn apple-btn-primary btn-tile rounded-pill">Learn more</a>
+                  <a class="btn apple-btn-outline btn-tile rounded-pill">Buy</a>
+                </div>
+              </div>
+              <div
+                class="bg-img img-ipad mt-3"
+                role="img"
+                aria-label="Colorful iPad models in silver, yellow, pink, and blue with Magic Keyboard Folio"
+              ></div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article
+              class="tile bg-black text-white d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-5 px-3"
+              id="watch-series-12"
+            >
+              <h3 class="tile-title watch-title d-flex align-items-center justify-content-center gap-2 mb-0">
+                <svg class="apple-icon" viewBox="0 12 14 17" fill="currentColor" aria-hidden="true">
+                  <path d="M13.0729 17.6825a3.61 3.61 0 0 0-1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1-1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1-1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0-.031-.32 3.5686 3.5686 0 0 0-2.3445 1.2084 3.4629 3.4629 0 0 0-.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z" />
+                </svg>
+                <span>WATCH</span>
+                <span class="fw-normal watch-series">SERIES 12</span>
+              </h3>
+              <div
+                class="bg-img img-watch my-3"
+                role="img"
+                aria-label="Apple Watch Series 12 front showing 62 BPM heart rate and back showing glowing green optical sensor"
+              ></div>
+              <div>
+                <p class="tile-sub mb-3">
+                  The most accurate heart rate<br />sensing in a wearable.<sup>1</sup>
+                </p>
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+                  <a class="btn apple-btn-primary btn-tile rounded-pill">Learn more</a>
+                  <a class="btn apple-btn-outline-light btn-tile rounded-pill">Buy</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promo Row 2: HomeView | MacBook Neo -->
+      <section class="container-fluid px-12" aria-label="HomeView and MacBook Neo">
+        <div class="row row-cols-1 row-cols-lg-2 g-12">
+          <div class="col">
+            <article
+              class="tile surface-light d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-4 px-3"
+              id="homeview"
+            >
+              <div>
+                <h3 class="tile-title fw-semibold d-flex align-items-center justify-content-center gap-2 mb-2">
+                  <svg class="apple-icon" viewBox="0 12 14 17" fill="currentColor" aria-hidden="true">
+                    <path d="M13.0729 17.6825a3.61 3.61 0 0 0-1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1-1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1-1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0-.031-.32 3.5686 3.5686 0 0 0-2.3445 1.2084 3.4629 3.4629 0 0 0-.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z" />
+                  </svg>
+                  <span>HomeView</span>
+                </h3>
+                <p class="tile-sub mb-3">
+                  Designed for<br class="d-md-none" /> life at home.
+                </p>
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+                  <a class="btn apple-btn-primary btn-tile rounded-pill">Learn more</a>
+                  <a class="btn apple-btn-outline btn-tile rounded-pill">Buy</a>
+                </div>
+              </div>
+              <div
+                class="bg-img img-homeview mt-3"
+                role="img"
+                aria-label="Two Apple HomeView smart displays showing Butternut Squash Soup recipe and photo clock"
+              ></div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article
+              class="tile surface-light d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-0 px-3"
+              id="macbook-neo"
+            >
+              <div>
+                <h3 class="tile-title fw-semibold mb-2">MacBook Neo</h3>
+                <p class="tile-sub mb-3">
+                  Amazing Mac.<br class="d-md-none" /> Surprising price.
+                </p>
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+                  <a class="btn apple-btn-primary btn-tile rounded-pill">Learn more</a>
+                  <a class="btn apple-btn-outline btn-tile rounded-pill">Buy</a>
+                </div>
+              </div>
+              <div
+                class="bg-img img-macbook mt-3"
+                role="img"
+                aria-label="Hand holding up a vibrant lime-yellow MacBook Neo laptop"
+              ></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promo Row 3: Upgrade | Card -->
+      <section class="container-fluid px-12" aria-label="Apple Upgrade and Apple Card">
+        <div class="row row-cols-1 row-cols-lg-2 g-12">
+          <div class="col">
+            <article
+              class="tile surface-alt d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-4 px-3"
+              id="apple-upgrade"
+            >
+              <div>
+                <h3 class="tile-title fw-semibold d-flex align-items-center justify-content-center gap-2 mb-2">
+                  <svg class="apple-icon" viewBox="0 12 14 17" fill="currentColor" aria-hidden="true">
+                    <path d="M13.0729 17.6825a3.61 3.61 0 0 0-1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1-1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1-1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0-.031-.32 3.5686 3.5686 0 0 0-2.3445 1.2084 3.4629 3.4629 0 0 0-.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z" />
+                  </svg>
+                  <span>Upgrade</span>
+                </h3>
+                <p class="tile-sub mb-3">
+                  Love it. Lease it.<br class="d-md-none" /> Upgrade it.<sup>2</sup>
+                </p>
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+                  <a class="btn apple-btn-primary btn-tile rounded-pill">Learn more</a>
+                </div>
+              </div>
+              <div
+                class="bg-img img-upgrade mt-3"
+                role="img"
+                aria-label="Apple Watch Starlight with colorful layered origami artwork"
+              ></div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article
+              class="tile surface-light d-flex flex-column align-items-center justify-content-between text-center pt-5 pb-4 px-3"
+              id="apple-card"
+            >
+              <div>
+                <h3 class="tile-title fw-semibold d-flex align-items-center justify-content-center gap-2 mb-2">
+                  <svg class="apple-icon" viewBox="0 12 14 17" fill="currentColor" aria-hidden="true">
+                    <path d="M13.0729 17.6825a3.61 3.61 0 0 0-1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1-1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1-1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0-.031-.32 3.5686 3.5686 0 0 0-2.3445 1.2084 3.4629 3.4629 0 0 0-.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z" />
+                  </svg>
+                  <span>Card</span>
+                </h3>
+                <p class="tile-sub mb-3">
+                  Get up to 3% Daily Cash back<br />with every purchase.
+                </p>
+                <div class="d-flex justify-content-center gap-2 gap-md-3 flex-nowrap">
+                  <a class="btn apple-btn-primary btn-tile rounded-pill">Learn more</a>
+                  <a class="btn apple-btn-outline btn-tile rounded-pill">Apply now</a>
+                </div>
+              </div>
+              <div
+                class="bg-img img-card mt-3"
+                role="img"
+                aria-label="Titanium Apple Card tilted on a light studio background"
+              ></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (desktop 5-column grid, mobile smooth Bootstrap collapse accordion) -->
+    <footer class="surface-light site-footer" id="footer-directory">
+      <div class="container-fluid nav-wrap py-4">
+        <div class="border-bottom pb-3 mb-md-4 footer-notes">
+          <ol class="ps-3 mb-2 d-flex flex-column gap-2">
+            <li>
+              Based on data from an Apple-conducted study of heart rate accuracy, during July and
+              August 2026, utilizing commercially available best-selling wearables available as of
+              June 2026. For more information, visit
+              <a class="text-decoration-underline text-body">apple.com/HRAccuracy</a>.
+            </li>
+            <li>
+              Apple Upgrade is a device leasing program available in the U.S. (excluding U.S.
+              territories). Leases are provided by Klarna: subject to eligibility and credit
+              approval, including final approval at checkout. To be eligible, you must be a U.S.
+              resident, at least 18 years old (or the legal age in your state), have an accepted
+              credit or debit card, and have an Apple Account. Additional eligibility criteria
+              apply. Device must be in good condition upon return; damage fees may apply. For
+              iPhone only: In order to lease an iPhone, you must select an eligible carrier (but
+              you cannot use a prepaid carrier plan). Upgrades require entering into a new lease
+              and are subject to eligibility and credit approval. Apple Upgrade is not available
+              on refurbished devices or online at the following special stores: Apple Employee
+              Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for
+              small businesses or enterprises; Government, Education, or Veterans and Military
+              Purchase Programs.
+            </li>
+          </ol>
+          <p class="mb-2">
+            To access and use all Apple Card features and products available only to Apple Card
+            users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the
+            latest version of iOS or iPadOS. Apple Card is subject to credit approval, available
+            only for qualifying applicants in the United States, and issued by Goldman Sachs Bank
+            USA, Salt Lake City Branch.
+          </p>
+          <p class="mb-2">
+            Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of
+            Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor
+            Apple Payments Services LLC is a bank.
+          </p>
+          <p class="mb-2">
+            All communications from Apple and Goldman Sachs Bank USA about Apple Card (including
+            transactional and marketing communications) and customer service support are available
+            in English. Certain communications about Apple Card can be viewed in another language
+            depending on your device language settings. If you reside in the U.S. Virgin Islands,
+            American Samoa, Guam, Northern Mariana Islands, or U.S. Minor Outlying Islands, please
+            call Goldman Sachs at 877-255-5923 with questions about Apple Card.
+          </p>
+          <p class="mb-2">
+            Learn more about how Apple Card applications are evaluated at
+            <a class="text-decoration-underline text-body">support.apple.com/kb/HT209218</a>.
+          </p>
+          <p class="mb-2">
+            A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV.
+          </p>
+          <p class="mb-0">
+            Features are subject to change. Some features, applications, and services may not be
+            available in all regions or all languages.
+          </p>
+        </div>
+
+        <nav class="row row-cols-1 row-cols-md-5 g-0 g-md-4 mb-3 mb-md-4" aria-label="Apple Directory">
+          <!-- Column 1 -->
+          <div class="col">
+            <div class="footer-group">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-shop" aria-expanded="false">
+                <span>Shop and Learn</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-shop">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Store</a></li>
+                  <li><a>Mac</a></li>
+                  <li><a>iPad</a></li>
+                  <li><a>iPhone</a></li>
+                  <li><a>Watch</a></li>
+                  <li><a>Vision</a></li>
+                  <li><a>AirPods</a></li>
+                  <li><a>Home</a></li>
+                  <li><a>AirTag</a></li>
+                  <li><a>Accessories</a></li>
+                  <li><a>Gift Cards</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-group mt-md-4">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-wallet" aria-expanded="false">
+                <span>Apple Wallet</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-wallet">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Wallet</a></li>
+                  <li><a>Apple Card</a></li>
+                  <li><a>Apple Pay</a></li>
+                  <li><a>Apple Cash</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="col">
+            <div class="footer-group">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-account" aria-expanded="false">
+                <span>Account</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-account">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Manage Your Apple Account</a></li>
+                  <li><a>Apple Store Account</a></li>
+                  <li><a>iCloud.com</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-group mt-md-4">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-ent" aria-expanded="false">
+                <span>Entertainment</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-ent">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Apple One</a></li>
+                  <li><a>Apple TV</a></li>
+                  <li><a>Apple Music</a></li>
+                  <li><a>Apple Arcade</a></li>
+                  <li><a>Apple Fitness+</a></li>
+                  <li><a>Apple News+</a></li>
+                  <li><a>Apple Podcasts</a></li>
+                  <li><a>Apple Books</a></li>
+                  <li><a>App Store</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="col">
+            <div class="footer-group">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-store" aria-expanded="false">
+                <span>Apple Store</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-store">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Find a Store</a></li>
+                  <li><a>Genius Bar</a></li>
+                  <li><a>Today at Apple</a></li>
+                  <li><a>Group Reservations</a></li>
+                  <li><a>Apple Camp</a></li>
+                  <li><a>Apple Store App</a></li>
+                  <li><a>Certified Refurbished</a></li>
+                  <li><a>Apple Upgrade</a></li>
+                  <li><a>Apple Trade In</a></li>
+                  <li><a>Financing</a></li>
+                  <li><a>Carrier Deals at Apple</a></li>
+                  <li><a>Order Status</a></li>
+                  <li><a>Shopping Help</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 4 -->
+          <div class="col">
+            <div class="footer-group">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-biz" aria-expanded="false">
+                <span>For Business</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-biz">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Apple and Business</a></li>
+                  <li><a>Shop for Business</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-group mt-md-4">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-edu" aria-expanded="false">
+                <span>For Education</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-edu">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Apple and Education</a></li>
+                  <li><a>Shop for K-12</a></li>
+                  <li><a>Shop for College</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-group mt-md-4">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-health" aria-expanded="false">
+                <span>For Healthcare</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-health">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Apple and Healthcare</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-group mt-md-4">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-gov" aria-expanded="false">
+                <span>For Government</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-gov">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Apple and Government</a></li>
+                  <li><a>Shop for Veterans and Military</a></li>
+                  <li><a>Shop for State and Local Employees</a></li>
+                  <li><a>Shop for Federal Employees</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 5 -->
+          <div class="col">
+            <div class="footer-group">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-values" aria-expanded="false">
+                <span>Apple Values</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-values">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Accessibility</a></li>
+                  <li><a>Education</a></li>
+                  <li><a>Environment</a></li>
+                  <li><a>Inclusion and Diversity</a></li>
+                  <li><a>Privacy</a></li>
+                  <li><a>Racial Equity and Justice</a></li>
+                  <li><a>Supply Chain Innovation</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-group mt-md-4">
+              <button type="button" class="footer-toggle" data-bs-toggle="collapse" data-bs-target="#ft-about" aria-expanded="false">
+                <span>About Apple</span>
+                <svg class="toggle-icon d-md-none" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4" /></svg>
+              </button>
+              <div class="collapse d-md-block" id="ft-about">
+                <ul class="list-unstyled footer-list">
+                  <li><a>Newsroom</a></li>
+                  <li><a>Apple Leadership</a></li>
+                  <li><a>Career Opportunities</a></li>
+                  <li><a>Investors</a></li>
+                  <li><a>Ethics &amp; Compliance</a></li>
+                  <li><a>Events</a></li>
+                  <li><a>Contact Apple</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <p class="pb-3 mb-3 border-bottom-md">
+          More ways to shop: <a class="shop-link">Find an Apple Store</a> or
+          <a class="shop-link">other retailer</a> near you. Or call
+          <a class="shop-link">1-800-MY-APPLE</a> (1-800-692-7753).
+        </p>
+
+        <div class="d-flex flex-column-reverse flex-md-row align-items-start align-items-md-center justify-content-between gap-2 gap-md-3">
+          <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center flex-wrap gap-2 gap-md-4">
+            <span>Copyright © 2026 Apple Inc. All rights reserved.</span>
+            <ul class="list-unstyled d-flex flex-wrap align-items-center mb-0 legal-links">
+              <li><a>Privacy Policy</a></li>
+              <li><a>Terms of Use</a></li>
+              <li><a>Sales and Refunds</a></li>
+              <li><a>Legal</a></li>
+              <li><a>Site Map</a></li>
+            </ul>
+          </div>
+          <div class="d-flex align-items-center gap-2 text-nowrap">
+            <span>United States (English)</span>
+            <span class="text-secondary">|</span>
+            <a class="legal-locale">Español</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS bundle (powers smooth navbar & footer collapse) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

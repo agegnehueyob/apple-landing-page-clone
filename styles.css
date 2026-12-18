@@ -1,0 +1,248 @@
+/* Minimal custom styles on top of Bootstrap 5 */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #1d1d1f;
+  background: white;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Equal 12px spacing helpers */
+.gap-12 { gap: 12px; }
+.pb-12 { padding-bottom: 12px; }
+.px-12 { padding-left: 12px; padding-right: 12px; }
+.g-12 { --bs-gutter-x: 12px; --bs-gutter-y: 12px; }
+
+/* Seamless section colors matching product photos */
+.surface-light { background: #f5f5f7; }
+.surface-alt { background: #f6f5f8; }
+
+/* Wide container matching original header/footer margins */
+.nav-wrap {
+  max-width: 1400px;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+/* Header */
+.site-header {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #e5e5e7;
+}
+.nav-icon,
+.site-header .nav-link {
+  color: #1d1d1f;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  height: 56px;
+}
+.nav-icon:hover,
+.site-header .nav-link:hover {
+  color: black;
+}
+@media (min-width: 992px) {
+  .icon-group { display: contents !important; }
+}
+
+/* Animated hamburger lines */
+.menu-btn {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 28px;
+  height: 56px;
+}
+.menu-line {
+  width: 18px;
+  height: 1.5px;
+  background: #1d1d1f;
+  transition: transform 0.28s ease;
+}
+.menu-btn[aria-expanded="true"] .top {
+  transform: translateY(3.75px) rotate(45deg);
+}
+.menu-btn[aria-expanded="true"] .bottom {
+  transform: translateY(-3.75px) rotate(-45deg);
+}
+.mobile-drawer {
+  position: absolute;
+  top: 56px;
+  left: 0;
+  right: 0;
+}
+.mobile-link {
+  font-size: 20px;
+  font-weight: 600;
+  padding: 4px 0;
+}
+
+/* Full-viewport heroes & equal-height promo tiles */
+.hero { min-height: 92vh; overflow: hidden; }
+.tile { min-height: 88vh; height: 100%; overflow: hidden; }
+
+.hero-title { font-size: 60px; line-height: 1.07; letter-spacing: -1.5px; }
+.hero-sub { font-size: 26px; line-height: 1.25; }
+.tile-title { font-size: 44px; line-height: 1.08; letter-spacing: -1px; }
+.tile-sub { font-size: 21px; line-height: 1.26; }
+.watch-title { font-size: 34px; font-weight: 700; letter-spacing: 2px; }
+.watch-series { font-size: 28px; letter-spacing: 2.5px; }
+.apple-icon { height: 38px; width: auto; margin-top: -5px; }
+
+/* Apple blue pill buttons */
+.apple-btn-primary {
+  background: #0071e3;
+  border: 1px solid #0071e3;
+  color: white;
+  padding: 12px 26px;
+  font-size: 15px;
+}
+.apple-btn-primary:hover {
+  background: #0077ed;
+  border-color: #0077ed;
+  color: white;
+}
+.apple-btn-outline {
+  color: #0066cc;
+  border: 1px solid #0066cc;
+  padding: 12px 26px;
+  font-size: 15px;
+}
+.apple-btn-outline:hover {
+  background: #0066cc;
+  color: white;
+}
+.apple-btn-outline-light {
+  color: #2997ff;
+  border: 1px solid #2997ff;
+  padding: 12px 26px;
+  font-size: 15px;
+}
+.apple-btn-outline-light:hover {
+  background: #2997ff;
+  color: black;
+}
+.btn-tile {
+  padding: 10px 22px;
+  font-size: 14px;
+}
+
+/* Shared CSS background-image cover style (zero distortion via matching aspect-ratio) */
+.bg-img {
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.img-holiday { max-width: 280px; aspect-ratio: 6 / 5; background-image: url("./assets/apple/holiday-gift-logo.png"); }
+.img-iphone { max-width: 720px; aspect-ratio: 74 / 51; background-position: center bottom; background-image: url("./assets/apple/iphone-lineup.png"); }
+.img-airpods { max-width: 680px; aspect-ratio: 76 / 45; background-image: url("./assets/apple/airpods-pro-3.png"); }
+.img-ipad { max-width: 470px; aspect-ratio: 14 / 13; background-image: url("./assets/apple/ipad-a16.png"); }
+.img-watch { max-width: 600px; aspect-ratio: 41 / 23; background-image: url("./assets/apple/watch-series-12.png"); }
+.img-homeview { max-width: 520px; aspect-ratio: 14 / 11; background-image: url("./assets/apple/homeview.png"); }
+.img-macbook { max-width: 530px; aspect-ratio: 690 / 577; background-position: center bottom; background-image: url("./assets/apple/macbook-neo.png"); }
+.img-upgrade { max-width: 460px; aspect-ratio: 112 / 97; background-image: url("./assets/apple/apple-upgrade.png"); }
+.img-card { max-width: 520px; aspect-ratio: 4 / 3; background-image: url("./assets/apple/apple-card.png"); }
+
+/* Footer */
+.site-footer {
+  color: #555;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.footer-notes {
+  border-color: #d2d2d7 !important;
+}
+.footer-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: none;
+  border: 0;
+  padding: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d1d1f;
+  text-align: left;
+  pointer-events: none;
+}
+.toggle-icon {
+  transition: transform 0.28s ease;
+}
+.footer-toggle[aria-expanded="true"] .toggle-icon {
+  transform: rotate(180deg);
+}
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 0;
+}
+.footer-list a:hover,
+.legal-links a:hover,
+.legal-locale:hover {
+  text-decoration: underline;
+  color: black;
+}
+.shop-link {
+  color: #0066cc;
+  text-decoration: underline;
+}
+.legal-links li:not(:last-child)::after {
+  content: "|";
+  margin: 0 10px;
+  color: #bdbdc2;
+}
+.border-bottom-md {
+  border-bottom: 1px solid #d2d2d7;
+}
+
+/* Mobile sizing & interactive footer accordion */
+@media (max-width: 767px) {
+  .nav-wrap { padding-left: 18px; padding-right: 18px; }
+  .hero { min-height: 78vh; }
+  .tile { min-height: 68vh; height: 100%; }
+
+  .hero-title { font-size: 30px; letter-spacing: -0.5px; }
+  .hero-sub, .tile-sub { font-size: 13px; }
+  .tile-title { font-size: 26px; }
+  .watch-title { font-size: 22px; }
+  .watch-series { font-size: 18px; }
+  .apple-icon { height: 24px; width: auto; }
+
+  .apple-btn-primary,
+  .apple-btn-outline,
+  .apple-btn-outline-light,
+  .btn-tile {
+    padding: 8px 16px;
+    font-size: 11px;
+  }
+
+  .img-holiday { max-width: 215px; }
+  .img-iphone { margin-top: auto !important; }
+
+  .site-footer { font-size: 10px; }
+  .footer-group { border-bottom: 1px solid #d2d2d7; }
+  .footer-toggle {
+    pointer-events: auto;
+    cursor: pointer;
+    padding: 13px 0;
+    font-size: 11px;
+  }
+  .footer-list {
+    padding: 0 0 14px 10px;
+    font-size: 11px;
+  }
+  .border-bottom-md { border-bottom: none; }
+}
