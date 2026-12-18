@@ -41,3 +41,4 @@ Double-click `index.html` to open it directly in any browser—or serve the fold
 ## Disclaimer
 
 This project is an educational frontend clone and is not affiliated with or endorsed by Apple Inc.
+# apple-landing-page-clone
